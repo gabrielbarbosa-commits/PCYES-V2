@@ -1,0 +1,22 @@
+# Dependencies / build
+node_modules
+dist
+
+# Git / environment / logs
+.git
+.env*
+.vercel
+*.log
+
+# Editor
+.vscode
+.idea
+
+# Docker files
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Docs
+README.md
+ATTRIBUTIONS.md
